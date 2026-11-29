@@ -15,15 +15,15 @@ public class PlayerCollision : MonoBehaviour
 
 void Start()
 {
-     OriginalMoveSpeed = playerMovement.MoveSpeed;  
-     OriginalMaxSpeed = playerMovement.MaxSpeed;
-
+              OriginalMoveSpeed = playerMovement.MoveSpeed;  
+              OriginalMaxSpeed = playerMovement.MaxSpeed;
 }
 
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Ground"))
         {
+            
             playerMovement.MoveSpeed = 200f;
         }
 
@@ -43,6 +43,7 @@ void Start()
         if (other.CompareTag("Ground"))
         {
             playerMovement.MoveSpeed = OriginalMoveSpeed;
+            playerMovement.MaxSpeed = OriginalMaxSpeed;
         }
         if (other.CompareTag("SpeedBoost"))
             {

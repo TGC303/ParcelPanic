@@ -1,4 +1,3 @@
-using UnityEditor;
 using UnityEngine;
 
 
@@ -32,6 +31,7 @@ public class PlayerMovement : MonoBehaviour
         Moving();
         Steering();
         GroundTraction();
+        FlipCar();
     }
 
     void Moving()
@@ -56,6 +56,14 @@ public class PlayerMovement : MonoBehaviour
         //Traction
         MoveForce = Vector3.Lerp(MoveForce.normalized, transform.forward, Traction * Time.deltaTime) * MoveForce.magnitude;
     }
+
+    void FlipCar()
+{
+    if (transform.up.y < 0.2f)
+    {
+        transform.eulerAngles = new Vector3(0, transform.eulerAngles.y, 0);
+    }
+}
     
 
 }

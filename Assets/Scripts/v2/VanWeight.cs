@@ -33,10 +33,31 @@ public class VanWeight : MonoBehaviour
         Debug.Log("Total weight: " + playerMovement.VanWeight + "kg");
     }
 
-    public void RemoveWeight()
+    public void SmallRemoveWeight()
     {
         // Find parcels between 5kg and 100kg
-        List<float> availableParcels = collectedParcels.FindAll(weight => weight >= 5 && weight <= 1000);
+        List<float> availableParcels = collectedParcels.FindAll(weight => weight >= 5 && weight <= 125);
+
+        if (availableParcels.Count > 0)
+        {
+            // Randomly select a collected parcel
+            float weight = availableParcels[Random.Range(0, availableParcels.Count)];
+            collectedParcels.Remove(weight);
+            playerMovement.VanWeight -= weight;
+
+            Debug.Log("Parcel delivered: " + weight + "kg");
+            Debug.Log("Remaining weight: " + playerMovement.VanWeight + "kg");
+        }
+        else
+        {
+            Debug.Log("No suitable parcels to deliver");
+        }
+    }
+
+     public void BigRemoveWeight()
+    {
+        // Find parcels between 5kg and 100kg
+        List<float> availableParcels = collectedParcels.FindAll(weight => weight >= 126 && weight <= 250);
 
         if (availableParcels.Count > 0)
         {
