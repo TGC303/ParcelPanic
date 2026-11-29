@@ -6,6 +6,7 @@ public class VanWeight : MonoBehaviour
     public PlayerMovement playerMovement;
 
     public List<float> collectedParcels = new List<float>();
+      public AudioSource audioPlayer;
 
     public void AddWeight(float weight)
     {
@@ -44,6 +45,9 @@ public class VanWeight : MonoBehaviour
             float weight = availableParcels[Random.Range(0, availableParcels.Count)];
             collectedParcels.Remove(weight);
             playerMovement.VanWeight -= weight;
+            playerMovement.MoveSpeed += weight * 0.05f;
+            playerMovement.MaxSpeed += weight * 0.05f;
+            audioPlayer.Play();
 
             Debug.Log("Parcel delivered: " + weight + "kg");
             Debug.Log("Remaining weight: " + playerMovement.VanWeight + "kg");
@@ -56,7 +60,7 @@ public class VanWeight : MonoBehaviour
 
      public void BigRemoveWeight()
     {
-        // Find parcels between 5kg and 100kg
+        // Find parcels between 126g and 250g
         List<float> availableParcels = collectedParcels.FindAll(weight => weight >= 126 && weight <= 250);
 
         if (availableParcels.Count > 0)
@@ -65,7 +69,9 @@ public class VanWeight : MonoBehaviour
             float weight = availableParcels[Random.Range(0, availableParcels.Count)];
             collectedParcels.Remove(weight);
             playerMovement.VanWeight -= weight;
-
+            playerMovement.MoveSpeed += weight * 0.5f;
+            playerMovement.MaxSpeed += weight * 0.5f;
+            audioPlayer.Play();
             Debug.Log("Parcel delivered: " + weight + "kg");
             Debug.Log("Remaining weight: " + playerMovement.VanWeight + "kg");
         }

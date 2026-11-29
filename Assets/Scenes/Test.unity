@@ -531,6 +531,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DropPoint 1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3755733451696859501, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
+      propertyPath: m_TagString
+      value: Bg_DropOff
+      objectReference: {fileID: 0}
     - target: {fileID: 4563513117253907415, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
       propertyPath: m_LocalPosition.x
       value: 677.3
@@ -2214,8 +2218,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrassSlowdown
   playerMovement: {fileID: 608035052}
   vanWeight: {fileID: 608035067}
-  Speedamount: 1200
-  Maxamount: 1500
+  Speedamount: 1500
+  Maxamount: 1700
 --- !u!114 &608035067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3313,9 +3317,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3755733451696859501, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1365063850}
-    - targetCorrespondingSourceObject: {fileID: 3755733451696859501, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1365063849}
   m_SourcePrefab: {fileID: 100100000, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
 --- !u!1 &952312584 stripped
 GameObject:
@@ -4588,18 +4589,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4563513117253907415, guid: 4b63f8c52cb4c6440ad6a9b157d3da97, type: 3}
   m_PrefabInstance: {fileID: 952312583}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1365063849
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 952312584}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14483cd5db8a705428f1abbcc2aebfcb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DropOffManager
 --- !u!114 &1365063850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6607,7 +6596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 436868, guid: 70bf34f6c25c948458f254e87188b00b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.8
+      value: 1.18
       objectReference: {fileID: 0}
     - target: {fileID: 436868, guid: 70bf34f6c25c948458f254e87188b00b, type: 3}
       propertyPath: m_LocalPosition.z

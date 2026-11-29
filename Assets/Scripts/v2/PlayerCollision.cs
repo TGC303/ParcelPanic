@@ -24,7 +24,7 @@ void Start()
         if (other.CompareTag("Ground"))
         {
             
-            playerMovement.MoveSpeed = 200f;
+            playerMovement.MoveSpeed = 200;
         }
 
     }
