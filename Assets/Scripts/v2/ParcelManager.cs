@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
@@ -15,7 +16,6 @@ public class ParcelManager : MonoBehaviour
 
     private float minZ = -68f;
     private float maxZ = 10f;
-
 
     private int maxParcels = 10;  // Maximum number of parcels allowed
 
@@ -38,5 +38,6 @@ public class ParcelManager : MonoBehaviour
             Instantiate(parcel, spawnPos, parcel.transform.rotation);
         }
     }
+
 
 }

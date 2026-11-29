@@ -1,9 +1,12 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Collections;
 
 public class VanWeight : MonoBehaviour
 {
     public PlayerMovement playerMovement;
+    public DropOffManager DropOffManager;
+
 
     public List<float> collectedParcels = new List<float>();
       public AudioSource audioPlayer;
@@ -48,7 +51,6 @@ public class VanWeight : MonoBehaviour
             playerMovement.MoveSpeed += weight * 0.05f;
             playerMovement.MaxSpeed += weight * 0.05f;
             audioPlayer.Play();
-
             Debug.Log("Parcel delivered: " + weight + "kg");
             Debug.Log("Remaining weight: " + playerMovement.VanWeight + "kg");
         }
@@ -80,4 +82,7 @@ public class VanWeight : MonoBehaviour
             Debug.Log("No suitable parcels to deliver");
         }
     }
+
+  
+
 }
