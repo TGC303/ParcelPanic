@@ -6,11 +6,11 @@ public class ParcelManager : MonoBehaviour
     private float startDelay = 2;
     private float spawnInterval = 1.5f;
 
-    private float minX = 24.31427f;
-    private float maxX = -25.26f;
+    private float minX = 38.4f;
+    private float maxX = -36.6f;
 
-    private float minZ = 23.33f ;
-    private float maxZ = -25.26f;
+    private float minZ = 250f;
+    private float maxZ = 280f;
     
     private int maxParcels = 10;  // Maximum number of parcels allowed
     
