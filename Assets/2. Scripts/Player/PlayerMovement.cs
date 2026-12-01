@@ -5,8 +5,6 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 MoveForce;
     public float MoveSpeed = 800;
     public float MaxSpeed = 900;
-    private float OriginalMoveSpeed = 0f;
-    private float OriginalMaxSpeed = 0f;
 
     private float Drag= 0.98f;
     public float SteerAngle = 12;
