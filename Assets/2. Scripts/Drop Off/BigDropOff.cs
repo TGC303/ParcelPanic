@@ -12,11 +12,12 @@ public class BigDropOff : MonoBehaviour
 
         if (other.CompareTag("Player") && gameObject.CompareTag("BgDropOff"))
         {
-            other.GetComponentInParent<RemoveParcelWeight>().BigRemoveWeight();
+            other.GetComponentInParent<RemoveParcelWeight>().BigRemoveWeight(this);
         }
     }
     public void Big_DropOff()
     {
+        isDelivered = true;
         StartCoroutine(Big_Coroutine());
     }
     

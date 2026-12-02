@@ -11,12 +11,12 @@ public class SmallDropOff : MonoBehaviour
     {
         if (other.CompareTag("Player")&& gameObject.CompareTag("SmDropOff") && !isDelivered)
         {
-            Debug.Log(isDelivered);
-            other.GetComponentInParent<RemoveParcelWeight>().SmallRemoveWeight();
+            other.GetComponentInParent<RemoveParcelWeight>().SmallRemoveWeight(this);
         }
     }
     public void Small_DropOff()
     {
+        isDelivered = true;
         StartCoroutine(Small_Coroutine());
     }
     
@@ -24,7 +24,6 @@ public class SmallDropOff : MonoBehaviour
     {
         GetComponent<Renderer>().material = NewMaterial;
         GetComponent<Collider>().enabled = false;
-        isDelivered = true;
         Debug.Log(isDelivered);
         yield return new WaitForSeconds(15f);
         GetComponent<Renderer>().material = OldMaterial;
