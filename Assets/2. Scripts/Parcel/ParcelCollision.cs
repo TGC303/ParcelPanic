@@ -19,9 +19,5 @@ public class ParcelCollision : MonoBehaviour
             Debug.Log("Parcel collected: " + parcelKg.parcelWeight + "kg");
             Destroy(gameObject);
         }
-        else
-        {
-            Debug.Log("Sorry We are full");
-        }
     }
 }

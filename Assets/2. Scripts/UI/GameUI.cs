@@ -6,6 +6,7 @@ public class GameUI : MonoBehaviour
     public PlayerWeight PlyerWeight;
     public TMP_Text weightText;
     public TMP_Text parcelListText;
+    public TMP_Text parcelCountText;
 
     public string[] smallItems = 
     {
@@ -21,6 +22,7 @@ public class GameUI : MonoBehaviour
     void Update()
     {
         weightText.text = "Van Weight: " + PlyerWeight.totalWeight + " kg";
+        parcelCountText.text = PlyerWeight.collectedParcels.Count + " /10";
         
         // Display individual parcels
         parcelListText.text = "Collected Parcels:\n";
@@ -39,5 +41,6 @@ public class GameUI : MonoBehaviour
 
             parcelListText.text += item + " - " + weight + " kg\n";
         }
+        
     }
 }
