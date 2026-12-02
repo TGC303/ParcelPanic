@@ -8734,8 +8734,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b6341db3c6975e49a76792834f450a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  MoveSpeed: 250
-  MaxSpeed: 300
+  MoveSpeed: 800
+  MaxSpeed: 950
   SteerAngle: 4
   Traction: 1.5
 --- !u!54 &2087258689
