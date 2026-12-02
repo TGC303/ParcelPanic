@@ -7,8 +7,10 @@ public class ParcelCollision : MonoBehaviour
     
     private void OnTriggerEnter(Collider other)
     {
-        // 
-        if (other.CompareTag("Player") && !collected)
+        PlayerWeight plyWeight = other.GetComponentInParent<PlayerWeight>(); // Gets the player's Weight
+        
+        
+        if (other.CompareTag("Player") && !collected && plyWeight.collectedParcels.Count <10 )
         {
             // Stops Player from getting two of the same parcels
             collected = true;
@@ -16,6 +18,10 @@ public class ParcelCollision : MonoBehaviour
             other.GetComponentInParent<PlayerWeight>().AddWeight(parcelKg.parcelWeight);
             Debug.Log("Parcel collected: " + parcelKg.parcelWeight + "kg");
             Destroy(gameObject);
+        }
+        else
+        {
+            Debug.Log("Sorry We are full");
         }
     }
 }
