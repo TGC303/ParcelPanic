@@ -14,13 +14,12 @@ public class PlayerCollision : MonoBehaviour
         // Save the original speeds
             OriginalMaxSpeed = movement.MaxSpeed;
             OriginalCurrentSpeed = movement.MoveSpeed;
-
-            Debug.Log("Original speeds: " + OriginalMaxSpeed + " | " + OriginalCurrentSpeed);
+            
             onSpeedRoad = true;
 
             // Speed boost
-            movement.MaxSpeed = 2000;
-            movement.MoveSpeed = 2200;
+            movement.MaxSpeed = 1700;
+            movement.MoveSpeed = 1800;
         }
     }
 
@@ -29,8 +28,8 @@ public class PlayerCollision : MonoBehaviour
         
           if (other.CompareTag("Speed") && onSpeedRoad)
         {
-            movement.MaxSpeed = 2000;
-            movement.MoveSpeed = 2200;
+            movement.MaxSpeed = 1700;
+            movement.MoveSpeed = 1800;
         }
     }
     
@@ -43,8 +42,6 @@ public class PlayerCollision : MonoBehaviour
             movement.MoveSpeed = OriginalCurrentSpeed;
 
             onSpeedRoad = false;
-
-            Debug.Log("Restored speeds: " + OriginalMaxSpeed + " | " + OriginalCurrentSpeed);
         }
     }
 }

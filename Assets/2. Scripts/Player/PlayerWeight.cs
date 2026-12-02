@@ -24,8 +24,8 @@ public class PlayerWeight : MonoBehaviour
             playerMovement.MaxSpeed -= weight * 0.5f;
         }
         // Minimum speed limits
-        playerMovement.MoveSpeed = Mathf.Max(250f, playerMovement.MoveSpeed);
-        playerMovement.MaxSpeed = Mathf.Max(300f, playerMovement.MaxSpeed);
+        playerMovement.MoveSpeed = Mathf.Max(100f, playerMovement.MoveSpeed);
+        playerMovement.MaxSpeed = Mathf.Max(100f, playerMovement.MaxSpeed);
         
         Debug.Log("Total weight: " + totalWeight + "kg");
     }
