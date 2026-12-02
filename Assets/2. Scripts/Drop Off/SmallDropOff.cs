@@ -28,5 +28,6 @@ public class SmallDropOff : MonoBehaviour
         yield return new WaitForSeconds(15f);
         GetComponent<Renderer>().material = OldMaterial;
         GetComponent<Collider>().enabled = true;
+        isDelivered = false;
     }
 }

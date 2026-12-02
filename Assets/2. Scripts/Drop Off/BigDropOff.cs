@@ -10,7 +10,7 @@ public class BigDropOff : MonoBehaviour
     void OnTriggerEnter(Collider other)
     {
 
-        if (other.CompareTag("Player") && gameObject.CompareTag("BgDropOff"))
+        if (other.CompareTag("Player") && gameObject.CompareTag("BgDropOff") && !isDelivered)
         {
             other.GetComponentInParent<RemoveParcelWeight>().BigRemoveWeight(this);
         }
@@ -28,5 +28,6 @@ public class BigDropOff : MonoBehaviour
         yield return new WaitForSeconds(15f);
         GetComponent<Renderer>().material = OldMaterial;
         GetComponent<Collider>().enabled = true;
+        isDelivered = false;
     }
 }
