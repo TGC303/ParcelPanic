@@ -7,10 +7,9 @@ TagManager:
   - Parcel
   - Ground
   - Road
-  - Building
-  - SpeedBoost
-  - DropOff
-  - Bg_DropOff
+  - Speed
+  - SmDropOff
+  - BgDropOff
   layers:
   - Default
   - TransparentFX
