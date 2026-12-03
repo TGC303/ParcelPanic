@@ -14,13 +14,14 @@ public class PlayerMovement : MonoBehaviour
     {
         Moving();
         Steering();
-        GroundTraction();
+        //GroundTraction();
     }
 
     void Moving()
     {
         // Moving
-        MoveForce += transform.forward * (MoveSpeed * Input.GetAxis("Vertical") * Time.deltaTime);
+        MoveForce = transform.forward * (MoveSpeed * Input.GetAxis("Vertical") * Time.deltaTime);
+        GroundTraction();
         transform.position += MoveForce * Time.deltaTime;
     }
 

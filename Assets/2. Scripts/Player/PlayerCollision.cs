@@ -18,8 +18,8 @@ public class PlayerCollision : MonoBehaviour
             onSpeedRoad = true;
 
             // Speed boost
-            movement.MaxSpeed = 1700;
-            movement.MoveSpeed = 1800;
+            movement.MaxSpeed = 2000;
+            movement.MoveSpeed = 2200;
         }
     }
 
@@ -28,8 +28,8 @@ public class PlayerCollision : MonoBehaviour
         
           if (other.CompareTag("Speed") && onSpeedRoad)
         {
-            movement.MaxSpeed = 1700;
-            movement.MoveSpeed = 1800;
+            movement.MaxSpeed = 2000;
+            movement.MoveSpeed = 2200;
         }
     }
     

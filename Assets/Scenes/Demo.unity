@@ -1162,7 +1162,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.0050000004, y: 0.38570386}
   m_AnchorMax: {x: 0.30875, y: 0.6572231}
-  m_AnchoredPosition: {x: -23.399963, y: 0.20000076}
+  m_AnchoredPosition: {x: -23.399963, y: 0.19999695}
   m_SizeDelta: {x: -43, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &301332450
@@ -8734,8 +8734,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b6341db3c6975e49a76792834f450a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  MoveSpeed: 800
-  MaxSpeed: 950
+  MoveSpeed: 1700
+  MaxSpeed: 1600
   SteerAngle: 4
   Traction: 1.5
 --- !u!54 &2087258689
