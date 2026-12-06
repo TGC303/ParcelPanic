@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 8280190766007342257}
   - component: {fileID: 2476576738351199995}
   - component: {fileID: 1204414513882930723}
-  - component: {fileID: 5802196862739539497}
   m_Layer: 0
   m_Name: DropPoint
   m_TagString: Untagged
@@ -113,15 +112,3 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 12.79298, y: 5, z: 12.792974}
   m_Center: {x: 0.000011205673, y: 0.2800114, z: -0.000009536743}
---- !u!114 &5802196862739539497
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1730527018388028111}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d29deceebf4708146a05836aed994986, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DropOffManger

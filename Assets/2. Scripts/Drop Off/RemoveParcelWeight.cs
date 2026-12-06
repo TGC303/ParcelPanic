@@ -6,6 +6,7 @@ public class RemoveParcelWeight : MonoBehaviour
     public PlayerWeight pw;
     public PlayerMovement pm;
     public AudioSource audioSource;
+    public PointManager point;
     
     public void SmallRemoveWeight(SmallDropOff smdropOff)
     {
@@ -21,6 +22,7 @@ public class RemoveParcelWeight : MonoBehaviour
             pm.MoveSpeed += weight * 0.005f;
             pm.MaxSpeed += weight * 0.005f;
             smdropOff.Small_DropOff();
+            point.totalPoints += 50;
             audioSource.Play();
             Debug.Log("Parcel delivered: " + weight + "kg");
             Debug.Log("Total weight: " + pw.totalWeight + "kg");
@@ -45,6 +47,7 @@ public class RemoveParcelWeight : MonoBehaviour
             pm.MoveSpeed += weight * 0.05f;
             pm.MaxSpeed += weight * 0.05f;
             bgdropOff.Big_DropOff();
+            point.totalPoints += 100;
             audioSource.Play();
             Debug.Log("Parcel delivered: " + weight + "kg");
             Debug.Log("Total weight: " + pw.totalWeight + "kg");
