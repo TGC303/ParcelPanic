@@ -22,4 +22,10 @@ public class UIManager : MonoBehaviour
     {
         SceneManager.LoadScene("MainMenu");
     }
+    
+    public void Retry()
+    {
+        SceneManager.LoadScene("Demo");
+    }
+    
 }
