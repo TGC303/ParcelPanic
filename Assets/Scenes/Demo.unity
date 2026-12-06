@@ -2692,12 +2692,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
       propertyPath: m_TagString
-      value: BgDropOff
+      value: SmDropOff
       objectReference: {fileID: 0}
     - target: {fileID: 2476576738351199995, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 717c76b7a6a33334d83a16962b1436f9, type: 2}
+      objectReference: {fileID: 2100000, guid: f3a49dbd5c7661f42b4a2e13bb52d6ea, type: 2}
     m_RemovedComponents:
     - {fileID: 5802196862739539497, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
     m_RemovedGameObjects: []
@@ -2705,7 +2705,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 646557901}
+      addedObject: {fileID: 646557905}
   m_SourcePrefab: {fileID: 100100000, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
 --- !u!4 &646557893 stripped
 Transform:
@@ -2717,7 +2717,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
   m_PrefabInstance: {fileID: 646557892}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &646557901
+--- !u!114 &646557905
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2726,10 +2726,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 646557894}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6755f12e9a82404bbc395a1f4e19004, type: 3}
+  m_Script: {fileID: 11500000, guid: 16dc2663d85e020488a8ad7f08740cec, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BigDropOff
-  OldMaterial: {fileID: 2100000, guid: 717c76b7a6a33334d83a16962b1436f9, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::SmallDropOff
+  OldMaterial: {fileID: 2100000, guid: f3a49dbd5c7661f42b4a2e13bb52d6ea, type: 2}
   NewMaterial: {fileID: 2100000, guid: 860fb90064cf8704794dade3a9d266b5, type: 2}
 --- !u!1 &669175856
 GameObject:
@@ -3218,7 +3218,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!82 &752342664
 AudioSource:
   m_ObjectHideFlags: 0
@@ -8734,8 +8734,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b6341db3c6975e49a76792834f450a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  MoveSpeed: 100
-  MaxSpeed: 110
+  MoveSpeed: 90
+  MaxSpeed: 90
   SteerAngle: 2
   Traction: 2.5
 --- !u!54 &2087258689

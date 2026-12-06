@@ -14,18 +14,18 @@ public class PlayerWeight : MonoBehaviour
         if (weight <= 25)
         {
             // Light parcel
-            playerMovement.MoveSpeed -= weight * 0.05f;
-            playerMovement.MaxSpeed -= weight * 0.05f;
+            playerMovement.MoveSpeed -= weight * 0.005f;
+            playerMovement.MaxSpeed -= weight * 0.005f;
         }
         else
         {
             // Heavy parcel
-            playerMovement.MoveSpeed -= weight * 0.5f;
-            playerMovement.MaxSpeed -= weight * 0.5f;
+            playerMovement.MoveSpeed -= weight * 0.05f;
+            playerMovement.MaxSpeed -= weight * 0.05f;
         }
         // Minimum speed limits
-        playerMovement.MoveSpeed = Mathf.Max(100f, playerMovement.MoveSpeed);
-        playerMovement.MaxSpeed = Mathf.Max(100f, playerMovement.MaxSpeed);
+        playerMovement.MoveSpeed = Mathf.Max(20, playerMovement.MoveSpeed);
+        playerMovement.MaxSpeed = Mathf.Max(20f, playerMovement.MaxSpeed);
         
         Debug.Log("Total weight: " + totalWeight + "kg");
     }

@@ -18,8 +18,8 @@ public class RemoveParcelWeight : MonoBehaviour
             float weight = availableParcels[Random.Range(0, availableParcels.Count)];
             pw.collectedParcels.Remove(weight);
             pw.totalWeight -= weight;
-            pm.MoveSpeed += weight * 0.05f;
-            pm.MaxSpeed += weight * 0.05f;
+            pm.MoveSpeed += weight * 0.005f;
+            pm.MaxSpeed += weight * 0.005f;
             smdropOff.Small_DropOff();
             audioSource.Play();
             Debug.Log("Parcel delivered: " + weight + "kg");
@@ -42,8 +42,8 @@ public class RemoveParcelWeight : MonoBehaviour
             float weight = availableParcels[Random.Range(0, availableParcels.Count)];
             pw.collectedParcels.Remove(weight);
             pw.totalWeight -= weight;
-            pm.MoveSpeed += weight * 0.65f;
-            pm.MaxSpeed += weight * 0.65f;
+            pm.MoveSpeed += weight * 0.05f;
+            pm.MaxSpeed += weight * 0.05f;
             bgdropOff.Big_DropOff();
             audioSource.Play();
             Debug.Log("Parcel delivered: " + weight + "kg");
