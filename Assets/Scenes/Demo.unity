@@ -811,6 +811,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 228289876}
+    - targetCorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 228289880}
   m_SourcePrefab: {fileID: 100100000, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
 --- !u!4 &228289873 stripped
 Transform:
@@ -836,6 +839,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BigDropOff
   OldMaterial: {fileID: 2100000, guid: 717c76b7a6a33334d83a16962b1436f9, type: 2}
   NewMaterial: {fileID: 2100000, guid: 860fb90064cf8704794dade3a9d266b5, type: 2}
+--- !u!114 &228289880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 228289874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19f728ae4f7af9140a195bf12bb45f76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BonusPoints
+  point: {fileID: 860323590}
 --- !u!1001 &232574569
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6811,6 +6827,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1604597709}
+    - targetCorrespondingSourceObject: {fileID: 1730527018388028111, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1604597713}
   m_SourcePrefab: {fileID: 100100000, guid: 6e9701deffd066f429e64e66cf977fd7, type: 3}
 --- !u!4 &1604597707 stripped
 Transform:
@@ -6836,6 +6855,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SmallDropOff
   OldMaterial: {fileID: 2100000, guid: f3a49dbd5c7661f42b4a2e13bb52d6ea, type: 2}
   NewMaterial: {fileID: 2100000, guid: 860fb90064cf8704794dade3a9d266b5, type: 2}
+--- !u!114 &1604597713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1604597708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19f728ae4f7af9140a195bf12bb45f76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BonusPoints
+  point: {fileID: 860323590}
 --- !u!1 &1630784878
 GameObject:
   m_ObjectHideFlags: 0
