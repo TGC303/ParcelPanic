@@ -8,39 +8,39 @@ public class GameUI : MonoBehaviour
     public TMP_Text parcelListText;
     public TMP_Text parcelCountText;
 
-    public string[] smallItems = 
+    public string[] smallItems =
     {
         "TV", "Microwave", "Chair", "Computer", "Dumbbells", "Purse", "Box Of Eggs"
     };
 
-    public string[] bigItems = 
+    public string[] bigItems =
     {
         "Fridge", "Car Engine", "Safe", "Vending Machine", "Table"
     };
 
-    
     void Update()
     {
         weightText.text = "Van Weight: " + PlyerWeight.totalWeight + " kg";
         parcelCountText.text = PlyerWeight.collectedParcels.Count + " /10";
-        
-        // Display individual parcels
+
         parcelListText.text = "Collected Parcels:\n";
 
         foreach (float weight in PlyerWeight.collectedParcels)
         {
             string[] items = smallItems;
+            string colour = "#00517f"; // Blue Text
 
             if (weight >= 120)
             {
                 items = bigItems;
+                colour = "#E69F00"; // Orange text
             }
 
             System.Random random = new System.Random((int)weight);
             string item = items[random.Next(items.Length)];
 
-            parcelListText.text += item + " - " + weight + " kg\n";
+            // Apply colour to text
+            parcelListText.text += "<color=" + colour + ">"  + item + " - " + weight + " kg</color>\n";
         }
-        
     }
 }
