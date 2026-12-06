@@ -6409,7 +6409,7 @@ GameObject:
   - component: {fileID: 1583696793}
   - component: {fileID: 1583696792}
   m_Layer: 0
-  m_Name: Player
+  m_Name: Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8736,8 +8736,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   MoveSpeed: 100
   MaxSpeed: 110
-  SteerAngle: 2.5
-  Traction: 2
+  SteerAngle: 2
+  Traction: 2.5
 --- !u!54 &2087258689
 Rigidbody:
   m_ObjectHideFlags: 0
