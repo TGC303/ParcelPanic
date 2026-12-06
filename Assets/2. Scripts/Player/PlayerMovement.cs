@@ -20,7 +20,7 @@ public class PlayerMovement : MonoBehaviour
     void Moving()
     {
         // Moving
-        MoveForce = transform.forward * (MoveSpeed * Input.GetAxis("Vertical") * Time.deltaTime);
+        MoveForce = transform.forward * (MoveSpeed * Input.GetAxis("Vertical"));
         GroundTraction();
         transform.position += MoveForce * Time.deltaTime;
     }
