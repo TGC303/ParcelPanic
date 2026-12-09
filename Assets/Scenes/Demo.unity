@@ -3416,7 +3416,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!82 &752342664
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3720,7 +3720,7 @@ Transform:
   m_GameObject: {fileID: 831223720}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -410.3, y: 0.4, z: -230.3}
+  m_LocalPosition: {x: -410.3, y: 0.1, z: -230.3}
   m_LocalScale: {x: 0.01733, y: 78.79822, z: 63.996346}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5774,6 +5774,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1711020599}
   - {fileID: 1769981197}
   - {fileID: 346532534}
   - {fileID: 1552987710}
@@ -5781,7 +5782,6 @@ Transform:
   - {fileID: 1261599548}
   - {fileID: 1720365179}
   - {fileID: 676524704}
-  - {fileID: 1711020599}
   - {fileID: 544626395}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -8494,7 +8494,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 922bfd283c6617d4da69fe36c0671d9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimerController
-  StarTime: 300
+  StarTime: 180
   TimerText: {fileID: 2084701646}
   countdown: 5
   playerMovement: {fileID: 2087258688}
@@ -9252,8 +9252,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8fb582b5fc290a4ea8886a7809c5180, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RemoveParcelWeight
-  pw: {fileID: 2087258695}
-  pm: {fileID: 2087258688}
+  plyWeight: {fileID: 2087258695}
+  plymove: {fileID: 2087258688}
   audioSource: {fileID: 1695070539}
   point: {fileID: 860323590}
 --- !u!1001 &2124517866
