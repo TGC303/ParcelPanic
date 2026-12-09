@@ -12,7 +12,7 @@ public class ParcelCollision : MonoBehaviour
         
         if (other.CompareTag("Player") && !collected && plyWeight.collectedParcels.Count <10 )
         {
-            // Stops Player from getting two of the same parcels
+            //stops Player from getting two of the same parcels
             collected = true;
 
             other.GetComponentInParent<PlayerWeight>().AddWeight(parcelKg.parcelWeight);

@@ -9,13 +9,38 @@ public class TimerController : MonoBehaviour
     public float StarTime = 3000f;
     private float TimeLeft;
     public TMP_Text TimerText;
+    public float countdown = 5f;
+    public PlayerMovement playerMovement;
 
     void Start()
     {
         TimeLeft = StarTime;
+        // Stop the player from moving
+        playerMovement.enabled = false;
+    }
+    
+    void Update()
+    {
+        if (countdown > 0)
+        {
+            StartingCountdown();
+        }
+        else
+        {
+            playerMovement.enabled = true;
+            GameTimer();
+        }
     }
 
-    void Update()
+    // 5 sec starting countdown
+    void StartingCountdown()
+    {
+        countdown -= Time.deltaTime;
+        TimerText.text = countdown.ToString("0");
+    }
+
+    // 3min game timer
+    void GameTimer()
     {
         if (TimeLeft > 0)
         {
@@ -25,6 +50,7 @@ public class TimerController : MonoBehaviour
         {
             SceneManager.LoadScene("GameOver");
         }
+
         TimeLeft = Mathf.Max(0, TimeLeft);
 
         int minutes = Mathf.CeilToInt(TimeLeft) / 60;
@@ -33,3 +59,4 @@ public class TimerController : MonoBehaviour
         TimerText.text = minutes.ToString("00") + ":" + seconds.ToString("00");
     }
 }
+    

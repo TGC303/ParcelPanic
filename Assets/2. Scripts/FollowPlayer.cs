@@ -25,8 +25,7 @@ public class FollowPlayer : MonoBehaviour
         // Position gets the X,Y,Z of the Camera's Current location
         transform.position = player.transform.position + player.transform.rotation * offset;
 
-        transform.rotation = player.transform.rotation
-                          * Quaternion.Euler(camrot);
+        transform.rotation = player.transform.rotation * Quaternion.Euler(camrot);
 
     }
 }

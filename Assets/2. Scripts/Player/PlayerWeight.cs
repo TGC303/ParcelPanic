@@ -4,13 +4,13 @@ using UnityEngine;
 public class PlayerWeight : MonoBehaviour
 {
     public PlayerMovement playerMovement;
-    public List<float> collectedParcels = new List<float>();
+    public List<float> collectedParcels = new List<float>(); //stores the weight of each parcel thats been collected
     public float totalWeight = 0f;
 
     public void AddWeight(float weight)
     {
-        collectedParcels.Add(weight);
-        totalWeight += weight;
+        collectedParcels.Add(weight); // adds the parcel to the list
+        totalWeight += weight; // increases the total weight
         if (weight <= 25)
         {
             // Light parcel

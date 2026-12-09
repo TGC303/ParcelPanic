@@ -9,7 +9,7 @@ public class BigDropOff : MonoBehaviour
     
     void OnTriggerEnter(Collider other)
     {
-
+        //find the player & makes sure it has that tag and its not been delivered
         if (other.CompareTag("Player") && gameObject.CompareTag("BgDropOff") && !isDelivered)
         {
             other.GetComponentInParent<RemoveParcelWeight>().BigRemoveWeight(this);

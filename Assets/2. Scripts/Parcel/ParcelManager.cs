@@ -21,14 +21,13 @@ public class ParcelManager : MonoBehaviour
     
     void SpawnParcels()
     {
-        // Count all parcels currently in the scene
+        //counts all parcels currently in the world
         GameObject[] parcels = GameObject.FindGameObjectsWithTag("Parcel");
 
         // Only spawn if there are less than 15
         if (parcels.Length < maxParcels)
         {
-            Vector3 spawnPos = new Vector3(Random.Range(minX, maxX),0,Random.Range(minZ, maxZ)
-            );
+            Vector3 spawnPos = new Vector3(Random.Range(minX, maxX),0,Random.Range(minZ, maxZ));
 
             Instantiate(parcel, spawnPos, parcel.transform.rotation);
         }
